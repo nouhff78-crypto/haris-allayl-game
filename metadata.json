@@ -1,0 +1,6 @@
+{
+  "name": "حارس الليل في الحي",
+  "description": "لعبة رعب وبحث عن الظواهر الغريبة من منظور الشخص الأول في حي جزائري ليلاً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
